@@ -1,0 +1,64 @@
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    background:url(https://i.pinimg.com/736x/24/2d/0d/242d0d794b471629b7c9b746b8a0a119.jpg);
+    background-repeat:no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment:fixed;
+}
+div{
+    text-align:center;
+    color:rgb(131, 3, 3);
+
+    }
+.task{
+    display:flex;
+    align-items:center;
+    text-align:left;
+    gap:20px;
+    padding:20px 50px;
+}
+.task p{
+    gap:40px;
+    margin:0;
+    padding:0;
+    line-height: 1.4;
+    word-break:break-word;
+    font-weight:800px;
+
+}
+.delBtn {
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius:10px;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin-left:20px;
+}
+.delBtn:hover{
+    background-color: rgb(253, 250, 250);
+    color:red;
+    border:2px solid red;
+    font-weight: bold;
+}
+#btn:hover{
+    background-color: white;
+    color:blue;
+    border:2px solid blue;
+    font-weight: bold;
+}
+#activity{
+    width:100%;
+    max-width:800px;
+    margin:4px;
+    border:none;
+    border-bottom:2px solid rgb(131, 3, 3);
+    outline:none;
+    }
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
